@@ -1,0 +1,6 @@
+venv/
+
+output.json
+__pycache__
+data/
+.csv
